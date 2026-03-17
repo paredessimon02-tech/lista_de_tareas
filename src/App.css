@@ -1,0 +1,91 @@
+.app-container {
+  max-width: 400px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-item.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+.filter-container {
+  margin: 15px 0;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filter-container button {
+  padding: 6px 12px;
+  border: none;
+  background-color: #2196f3;
+  color: white;
+  cursor: pointer;
+}
+
+.filter-container button:hover {
+  background-color: #1976d2;
+}
+
+.stats {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #333;
+}
+.completed-history {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.completed-history h2 {
+  font-size: 16px;
+  color: #4caf50;
+  margin-bottom: 10px;
+}
+
+.completed-history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.completed-history li {
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+  color: gray;
+}
